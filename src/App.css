@@ -1,31 +1,102 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Tela inteira */
+html,
+body,
+#root {
+  min-height: 100vh;
 }
 
-.App-header {
-  background-color: #282c34;
+/* Fundo bonito */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Container dos cards */
+#root > div {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+/* Card */
+.card {
+  width: 320px;
+  background: rgba(152, 223, 195, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Efeito hover */
+.card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Imagem */
+.card-img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+/* Conteúdo */
+.card-content {
+  padding: 20px;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.card-content h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-align: center;
 }
 
-.heart {
-  color: #ff0000;
+.card-content p {
+  margin: 10px 0;
+  font-size: 15px;
+  line-height: 1.4;
 }
 
-.small {
-  font-size: 0.75rem;
+/* Botão */
+.btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Já assistiu */
+.assistiu {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+/* Não assistiu */
+.nao-assistiu {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+}
+
+/* Hover botão */
+.btn:hover {
+  transform: scale(1.04);
 }
